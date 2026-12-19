@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0C2038,50:155E75,100:16A34A&amp;height=250&amp;section=header&amp;text=Samar%20Malik&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=39&amp;desc=Software%20Engineer%20%7C%20Python%20%26%20MERN%20Stack&amp;descSize=19&amp;descAlignY=61" alt="Samar Malik — Software Engineer, Python and MERN Stack Developer" width="100%" />
-
 # Hi, I'm Samar Malik! 👋
 
 ### Software Engineer | Full Stack Developer | Data Analytics
@@ -77,14 +75,6 @@ I am a **Software Engineer with 2+ years of professional experience** in full-st
 
 ### 🌿 SolveraDerma — Full Stack Ecommerce Platform
 
-![Project](https://img.shields.io/badge/Project-Live-16A34A?style=flat-square)
-![Stack](https://img.shields.io/badge/Stack-MERN-2563EB?style=flat-square)
-![Type](https://img.shields.io/badge/Type-Ecommerce-9333EA?style=flat-square)
-
-<a href="https://solveraderma.com/">
-  <img src="assets/solvera-showcase.webp" alt="SolveraDerma project: actual storefront, product detail, admin dashboard, customer account and checkout screenshots" width="100%" />
-</a>
-
 A live skincare ecommerce application combining a responsive shopping interface, backend APIs, database integration and administrative functionality.
 
 | Customer Experience | Administration & Backend |
@@ -99,29 +89,7 @@ A live skincare ecommerce application combining a responsive shopping interface,
 [![Visit SolveraDerma](https://img.shields.io/badge/Explore%20Live%20Website-16846B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://solveraderma.com/)
 
 ---
-
-### 📈 Retail Sales & Profit Analysis
-
-![Project](https://img.shields.io/badge/Project-Analytics%20Case%20Study-7C3AED?style=flat-square)
-![Data](https://img.shields.io/badge/Data-Synthetic-F59E0B?style=flat-square)
-![Tools](https://img.shields.io/badge/Tools-Python%20%26%20SQL-2563EB?style=flat-square)
-
-<img src="assets/retail-case.webp" alt="Retail sales and profit analysis dashboard with revenue, margin and return-rate metrics" width="100%" />
-
-A portfolio case study examining sales performance, gross profit, monthly trends and return rates using a synthetic retail dataset of **17,310 orders**.
-
-**Key focus:** Data cleaning · Exploratory analysis · KPI calculation · Data visualization · Business recommendations
-
-> [!NOTE]
-> This project uses synthetic data for learning and demonstration. The figures do not represent the actual results of a real company.
-
----
-
 ### 🐍 Python-Based Shopify Catalog Automation
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-95BF47?style=flat-square&logo=shopify&logoColor=black)
-![CSV](https://img.shields.io/badge/CSV-0D9488?style=flat-square)
 
 An automation workflow for bulk ecommerce catalog preparation, including:
 
@@ -129,14 +97,6 @@ An automation workflow for bulk ecommerce catalog preparation, including:
 - Price and compare-at price calculation
 - Image URLs and SEO-friendly alt text
 - Shopify-compatible CSV generation
-
-### 🗂️ CRM Management System
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Architecture](https://img.shields.io/badge/Architecture-MVC-6366F1?style=flat-square)
-![CRUD](https://img.shields.io/badge/Operations-CRUD-16A34A?style=flat-square)
-
-Contributed to a database-driven CRM project during full-stack development training, with dynamic forms, authentication, database connectivity and CRUD operations.
 
 ---
 
