@@ -1,23 +1,16 @@
-
 <div align="center">
 
-# SAMAR MALIK
+# Samar Malik | Developer Portfolio
 
-### Software Engineer | Python & Full-Stack Developer
+**Software Engineer · Python & MERN Stack Developer · Data Analytics**
 
-Building scalable web applications and data-driven solutions.
+A responsive professional portfolio showcasing my experience, technical skills, full-stack applications, ecommerce automation and analytics case studies.
 
-<br/>
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-<a href="https://github.com/Samarwarsimalik">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/samar-malik-b29996309/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:samarakhlaqmalik@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
+[GitHub](https://github.com/Samarwarsimalik) • [Live Ecommerce Project](https://solveraderma.com/) • [Email](mailto:samarakhlaqmalik@gmail.com)
 
 </div>
 
@@ -25,113 +18,137 @@ Building scalable web applications and data-driven solutions.
 
 ## About Me
 
-I'm a Software Engineer with experience in developing responsive, database-driven web applications and full-stack solutions.
+I am a Software Engineer with over two years of professional experience in full-stack development, ecommerce solutions and web technologies, with hands-on knowledge of Python and data analytics.
 
-Currently working at **Infoseek**, where I develop modern websites, integrate REST APIs, and work with e-commerce platforms.
+I currently work at **Infoseek Software Systems**, developing responsive, database-driven applications, integrating REST APIs, customizing ecommerce platforms and automating product catalog workflows.
 
-I enjoy solving real-world problems through clean code, thoughtful architecture, and user-focused development.
+I hold a B.Tech in Electrical Engineering from Jahangirabad Institute of Technology, affiliated with Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow.
 
-- 💼 Software Engineer at Infoseek
-- 🌱 Exploring modern web technologies
-- 💻 Focused on Python and Full-Stack Development
-- 📊 Interested in Data Analytics and Visualization
-- 📍 India
+## Portfolio Features
+
+- Responsive layout for desktop, tablet and mobile
+- Professional profile, work experience, technical skills and education
+- Project showcase with actual application screenshots
+- Interactive project category filters and case-study previews
+- Direct links to live projects, GitHub and email
+- Lightweight static implementation with locally stored visual assets and fonts
+- No backend, package installation or build process required
+
+## Featured Projects
+
+### SolveraDerma — Full Stack Ecommerce Platform
+
+![SolveraDerma project showcase](assets/solvera-showcase.webp)
+
+A live skincare ecommerce application developed using the MERN Stack.
+
+- Responsive storefront and product details
+- Customer authentication and account management
+- Product catalog, order management and admin dashboard
+- Checkout functionality and multiple payment options
+- REST API and database integration
+
+**Technologies:** MongoDB, Express.js, React.js, Node.js, REST APIs
+
+**Live website:** [solveraderma.com](https://solveraderma.com/)
+
+### Retail Sales & Profit Analysis
+
+![Retail analytics portfolio case study](assets/retail-case.webp)
+
+A data analytics portfolio demonstration exploring revenue, gross profit, order trends and returns across sales channels.
+
+**Technologies:** Python, SQL, Pandas, Data Visualization
+
+> This case study uses synthetic data from 17,310 orders. It is a portfolio demonstration, not actual company financial or sales performance.
+
+### Python-Based Shopify Catalog Automation
+
+An ecommerce automation workflow for product data preparation, title formatting, unique handles, price calculations, product image URLs and Shopify-compatible CSV generation.
+
+**Technologies:** Python, CSV, JSON, Shopify
+
+### CRM Management System
+
+A database-driven training project developed during my full-stack apprenticeship, with dynamic forms, user authentication, CRUD operations and MVC architecture.
+
+**Technologies:** MySQL, MVC Architecture, CRUD, Web Development
+
+## Technical Skills
+
+| Category | Technologies |
+| --- | --- |
+| Programming | Python, JavaScript, PHP, SQL |
+| Frontend | HTML5, CSS3, React.js, Responsive Web Design |
+| Backend | Node.js, Express.js, REST APIs, Authentication |
+| Databases | MongoDB, MySQL |
+| Ecommerce | WordPress, Shopify, Liquid, Zoho Commerce |
+| Data Analytics | Pandas, NumPy, Matplotlib, Microsoft Excel, EDA |
+| Development Tools | Git, GitHub, MVC, CRUD |
+
+Currently expanding my knowledge of Power BI and Business Intelligence.
+
+## Portfolio Tech Stack
+
+The portfolio website itself uses **HTML5, CSS3 and vanilla JavaScript**. MERN Stack and Python are featured project technologies, not runtime dependencies of this website.
+
+## Repository Structure
+
+```text
+portfolio/
+├── index.html                 # Website, CSS and JavaScript
+├── assets/
+│   ├── storefront.webp        # SolveraDerma homepage
+│   ├── solvera-showcase.webp  # Full ecommerce project showcase
+│   ├── retail-case.webp       # Retail analytics case study
+│   ├── inter-regular.ttf
+│   ├── inter-bold.ttf
+│   └── manrope-bold.ttf
+└── README.md                  # Repository documentation
+```
+
+## Getting Started
+
+1. Download or clone your repository.
+2. Keep `index.html` and the `assets/` folder together.
+3. Open `index.html` in a modern browser.
+
+Optionally, run a local web server using Python:
+
+```bash
+python -m http.server 8000
+```
+
+Open `http://localhost:8000` in your browser.
+
+No npm installation, database setup or environment variables are necessary.
+
+## Deployment on GitHub Pages
+
+1. Create a GitHub repository for the portfolio.
+2. Upload `index.html`, the complete `assets/` folder and this `README.md` to the repository root.
+3. Open **Settings → Pages**.
+4. Choose **Deploy from a branch**, select your default branch (usually `main`) and `/ (root)`.
+5. Save. Once the deployment completes, GitHub Pages will display the published website URL.
+
+Update the portfolio link in your LinkedIn profile and resume after confirming that the website is publicly accessible.
+
+## Customize
+
+Edit `index.html` to update the profile text, project details, contact links, colors or navigation. Replace the existing project images in `assets/` as necessary, retaining their filenames or updating references in the HTML.
+
+## Connect With Me
+
+- **GitHub:** [github.com/Samarwarsimalik](https://github.com/Samarwarsimalik)
+- **Email:** [samarakhlaqmalik@gmail.com](mailto:samarakhlaqmalik@gmail.com)
+- **Live project:** [solveraderma.com](https://solveraderma.com/)
+
+Open to opportunities in **Software Engineering, Full Stack Development, Python Development and Data Analytics**.
 
 ---
-
-## Technical Expertise
-
-**Programming Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css,mysql"/>
-</p>
-
-**Frameworks & Technologies**
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,wordpress"/>
-</p>
-
-**Databases & Tools**
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode"/>
-</p>
-
-**Data Analytics**
-
-`Pandas` · `NumPy` · `Matplotlib` · `Power BI` · `MS Excel`
-
----
-
-## Professional Experience
-
-**Software Engineer | Infoseek**
-<br/>
-<sub>September 2024 – Present</sub>
-
-- Developing responsive websites using React, JavaScript, HTML and CSS.
-- Customizing WordPress websites, themes and plugins.
-- Managing Shopify and Zoho Commerce stores.
-- Integrating REST APIs and dynamic website functionality.
-- Improving website performance and cross-device compatibility.
-
-**Web Developer Trainee | Softpro India Pvt. Ltd.**
-<br/>
-<sub>October 2023 – May 2024</sub>
-
-- Developed JSP pages for CRM applications.
-- Worked with Java, Servlets and MySQL.
-- Implemented MVC architecture, authentication and CRUD operations.
-
-**Data Analyst & Visualization | Global Exchange Program**
-<br/>
-<sub>June 2023 – August 2023</sub>
-
-- Performed exploratory data analysis using Python.
-- Created data visualizations and dashboards.
-- Developed an automated spreadsheet model that reduced manual data-entry time by 50%.
-
----
-
-## GitHub Overview
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Samarwarsimalik&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E"/>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samarwarsimalik&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E"/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=Samarwarsimalik&hide_border=true&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF"/>
-
-</div>
-
----
-
-## Education
-
-**Bachelor of Technology – Electrical Engineering**
-
-Jahangirabad Institute of Technology, Barabanki  
-2020 – 2024
-
----
-
-## Certification
-
-Full Stack Web Development – Softpro India Pvt. Ltd. (2024)
-
----
-
-<div align="center">
-
-### Let's Build Something Great Together.
-
-<a href="mailto:samarakhlaqmalik@gmail.com">Get in Touch</a>
-
-<br/><br/>
-
-<sub>Designed with simplicity, consistency and passion for technology.</sub>
+**Designed and developed as the professional portfolio of Samar Malik.**
 
 </div>
