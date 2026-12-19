@@ -156,61 +156,6 @@ My experience spans full-stack web applications, API integration, ecommerce cust
 | B.Tech — Electrical Engineering | Jahangirabad Institute of Technology (AKTU) | 2024 |
 | Full Stack Web Development Training | Softpro India Computer Technologies | 2024 |
 
----
-
-## 🌐 About This Portfolio
-
-This website is designed to present my development experience, technical skills and selected projects in a clean and interactive format.
-
-✅ Responsive interface  
-✅ Project category filtering  
-✅ Interactive case-study previews  
-✅ Actual project screenshots  
-✅ Lightweight, static architecture  
-✅ Direct professional contact links  
-
-**Portfolio implementation:** HTML5, CSS3 and vanilla JavaScript.
-
-The featured projects use additional technologies such as MERN Stack and Python; the portfolio itself does not require those runtimes.
-
-## 📁 Repository Structure
-
-```text
-portfolio/
-├── index.html
-├── assets/
-│   ├── storefront.webp
-│   ├── solvera-showcase.webp
-│   ├── retail-case.webp
-│   ├── inter-regular.ttf
-│   ├── inter-bold.ttf
-│   └── manrope-bold.ttf
-└── README.md
-```
-
-## ▶️ Run the Portfolio
-
-1. Download or clone the repository.
-2. Keep the `assets/` folder alongside `index.html`.
-3. Open `index.html` in your browser.
-
-Optional local server:
-
-```bash
-python -m http.server 8000
-```
-
-Open [http://localhost:8000](http://localhost:8000). No installation, backend or environment variables required.
-
-## 🚀 Deploy Using GitHub Pages
-
-1. Upload `index.html`, the complete `assets/` folder and this `README.md` to the repository root.
-2. Navigate to **Settings → Pages**.
-3. Choose **Deploy from a branch**.
-4. Select your default branch (usually `main`) and the `/ (root)` folder.
-5. Save and use the website URL once deployment succeeds.
-
----
 
 <div align="center">
 
